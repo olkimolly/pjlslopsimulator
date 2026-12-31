@@ -1,0 +1,179 @@
+{
+ "tersembunyi": false,
+ "gpu": "ANGLE (ARM, Mali-G52 MC2, OpenGL ES 3.2)",
+ "hp": {
+  "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "layar": "820x275",
+  "rapat": 1.75,
+  "inti": 8,
+  "mutu": 0,
+  "paket": "ringan"
+ },
+ "main": [
+  {
+   "fps": 2.1,
+   "gambar": "1129x516",
+   "ambang": 1.9,
+   "perintah": 561,
+   "ribuSegitiga": 948
+  },
+  {
+   "fps": 7.4,
+   "gambar": "1129x516",
+   "ambang": 1.9,
+   "perintah": 562,
+   "ribuSegitiga": 952
+  },
+  {
+   "fps": 8.4,
+   "gambar": "709x324",
+   "ambang": 3,
+   "perintah": 549,
+   "ribuSegitiga": 818
+  },
+  {
+   "fps": 9.2,
+   "gambar": "709x324",
+   "ambang": 3,
+   "perintah": 518,
+   "ribuSegitiga": 767
+  },
+  {
+   "fps": 13.2,
+   "gambar": "709x324",
+   "ambang": 3,
+   "perintah": 559,
+   "ribuSegitiga": 856
+  },
+  {
+   "fps": 13.5,
+   "gambar": "709x324",
+   "ambang": 3,
+   "perintah": 548,
+   "ribuSegitiga": 783
+  },
+  {
+   "fps": 13.9,
+   "gambar": "709x324",
+   "ambang": 3,
+   "perintah": 475,
+   "ribuSegitiga": 691
+  },
+  {
+   "fps": 16.7,
+   "gambar": "709x324",
+   "ambang": 3,
+   "perintah": 425,
+   "ribuSegitiga": 663
+  },
+  {
+   "fps": 15,
+   "gambar": "709x324",
+   "ambang": 3,
+   "perintah": 431,
+   "ribuSegitiga": 669
+  }
+ ],
+ "simulasiMs": 3,
+ "uji": {
+  "tanpa pendar": {
+   "normalMs": 106.2,
+   "ms": 101.2,
+   "hematPersen": 5,
+   "cpuNormal": 37.8,
+   "cpu": 38.6,
+   "perintah": 455,
+   "ribuSegitiga": 749
+  },
+  "penghalus tepi 2x": {
+   "normalMs": 106.2,
+   "ms": 106.9,
+   "hematPersen": -1,
+   "cpuNormal": 38.9,
+   "cpu": 38.5,
+   "perintah": 466,
+   "ribuSegitiga": 749
+  },
+  "penghalus tepi mati": {
+   "normalMs": 107.1,
+   "ms": 87.8,
+   "hematPersen": 18,
+   "cpuNormal": 40.7,
+   "cpu": 39.7,
+   "perintah": 466,
+   "ribuSegitiga": 749
+  },
+  "bayangan tidak diperbarui": {
+   "normalMs": 109.1,
+   "ms": 100.6,
+   "hematPersen": 8,
+   "cpuNormal": 37.8,
+   "cpu": 35,
+   "perintah": 432,
+   "ribuSegitiga": 672
+  },
+  "posisi benda tidak dihitung ulang": {
+   "normalMs": 110.1,
+   "ms": 102.1,
+   "hematPersen": 7,
+   "cpuNormal": 41.1,
+   "cpu": 33.8,
+   "perintah": 466,
+   "ribuSegitiga": 749
+  },
+  "resolusi setengah": {
+   "normalMs": 106.8,
+   "ms": 85.4,
+   "hematPersen": 20,
+   "cpuNormal": 39.3,
+   "cpu": 41.2,
+   "perintah": 466,
+   "ribuSegitiga": 749
+  },
+  "bahan polos": {
+   "normalMs": 110.8,
+   "ms": 64.2,
+   "hematPersen": 42,
+   "cpuNormal": 39.7,
+   "cpu": 25.1,
+   "perintah": 466,
+   "ribuSegitiga": 749
+  },
+  "segitiga hampir nol": {
+   "normalMs": 109.2,
+   "ms": 74.3,
+   "hematPersen": 32,
+   "cpuNormal": 41.8,
+   "cpu": 38.5,
+   "perintah": 466,
+   "ribuSegitiga": 59
+  },
+  "tanpa orang": {
+   "normalMs": 108.5,
+   "ms": 103.3,
+   "hematPersen": 5,
+   "cpuNormal": 37.6,
+   "cpu": 36.1,
+   "perintah": 444,
+   "ribuSegitiga": 716
+  },
+  "tanpa salinan (pohon, batu, bangunan)": {
+   "normalMs": 109.2,
+   "ms": 91.1,
+   "hematPersen": 17,
+   "cpuNormal": 41.5,
+   "cpu": 31,
+   "perintah": 348,
+   "ribuSegitiga": 465
+  },
+  "tanpa benda biasa": {
+   "normalMs": 108.3,
+   "ms": 54.8,
+   "hematPersen": 49,
+   "cpuNormal": 39.7,
+   "cpu": 17.8,
+   "perintah": 152,
+   "ribuSegitiga": 316
+  }
+ }
+}

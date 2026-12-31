@@ -1,0 +1,11 @@
+# Aset dan kode asli game milik olkimolly, tidak dibagikan ulang di sini
+PJLSlopSimulator*.html
+asal/
+dist/
+dist-teruji/
+node_modules/
+# Berkas lokal dan versi PC
+build-ulang/
+uji-sementara/
+about-gpu-*.txt
+__pycache__/
